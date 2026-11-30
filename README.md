@@ -1,12 +1,85 @@
-<h1 align="center">Hi 👋, I'm Raul Castañeda</h1>
-<h3 align="center">A passionate Software Engineer from Perú</h3>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rdcn93" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rdcn93" height="30" width="40" /></a>
-<a href="https://fb.com/rdcn93" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rdcn93" height="30" width="40" /></a>
-<a href="https://instagram.com/rdcn93" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rdcn93" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/rc-icon.svg" width="88" alt="{RC] — Raúl Castañeda" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<h1 align="center">Raúl Castañeda</h1>
+
+<p align="center">
+  <b>Senior Software Engineer · now focused on Data Engineering</b><br/>
+  <code>{ } ──▶ [ ]</code>&nbsp; From code to data · Lima, Peru · Open to remote roles (US / EU / LATAM)
+</p>
+
+<p align="center">
+  <a href="https://rdcn93.github.io"><img src="https://img.shields.io/badge/Portfolio-rdcn93.github.io-2DD4BF?style=flat-square&labelColor=061416" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/rdcn93"><img src="https://img.shields.io/badge/LinkedIn-rdcn93-2DD4BF?style=flat-square&logo=linkedin&logoColor=2DD4BF&labelColor=061416" alt="LinkedIn" /></a>
+  <a href="mailto:rdcn93@hotmail.com"><img src="https://img.shields.io/badge/Email-rdcn93@hotmail.com-2DD4BF?style=flat-square&labelColor=061416" alt="Email" /></a>
+</p>
+
+---
+
+### About me
+
+For 10+ years I have built enterprise and SaaS software with .NET, C#, React, TypeScript and Python for clients in the United States, Europe and Latin America. Much of that work sat close to data: ETL packages with SSIS for a bank and a government ministry, and applications handling confidential banking and financial data.
+
+Today I bring that engineering discipline (testing, CI/CD, clean code) to data pipelines with **Python, SQL, Databricks and Azure**.
+
+- **10+** years shipping software
+- **6** companies, US & LATAM
+- **4** Databricks badges in 2026
+- **3** continents of teammates
+
+### Experience
+
+| When | Role | Where |
+|---|---|---|
+| 2026 | Senior Software Engineer | **InAllMedia** · client **UL Solutions** — OAuth2 REST APIs, Microsoft Entra ID, Azure DevOps CI/CD (.NET 8, React, Next.js) |
+| 2022 – 2025 | Senior Software Engineer | **Bonzzu** · clients **Intelliflo** (financial advisory SaaS, CQRS, .NET, React) and **Pre-Pair** (desking and F&I for US RV dealerships, Django, PostgreSQL) |
+| 2022 | Senior Software Engineer | **Tismart** · client **Belcorp** — OWASP-based security and code-quality assessment (.NET) |
+| 2020 – 2022 | Semi-Senior Software Engineer | **Softtek** · client **BCP** — ETL packages with SSIS and banking applications (C#, SQL Server) |
+| 2016 – 2020 | Software Engineer | **Omnia Solution** — enterprise apps integrated with SAP (.NET, AngularJS, Angular, Java) |
+| 2015 – 2016 | Computer Science Intern | **Ministry of Education of Peru** — ASP.NET, SQL Server and SSIS |
+
+### Tech stack
+
+**Data**&nbsp;
+<img src="https://img.shields.io/badge/Python-0f2326?style=flat-square&logo=python&logoColor=2DD4BF" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-0f2326?style=flat-square" alt="SQL" />
+<img src="https://img.shields.io/badge/Databricks-0f2326?style=flat-square&logo=databricks&logoColor=2DD4BF" alt="Databricks" />
+<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0f2326?style=flat-square" alt="Azure Data Factory" />
+<img src="https://img.shields.io/badge/PySpark-0f2326?style=flat-square&logo=apachespark&logoColor=2DD4BF" alt="PySpark" />
+<img src="https://img.shields.io/badge/Delta%20Lake-0f2326?style=flat-square" alt="Delta Lake" />
+<img src="https://img.shields.io/badge/SSIS-0f2326?style=flat-square" alt="SSIS" />
+
+**Backend**&nbsp;
+<img src="https://img.shields.io/badge/.NET%20%2F%20C%23-0f2326?style=flat-square&logo=dotnet&logoColor=2DD4BF" alt=".NET / C#" />
+<img src="https://img.shields.io/badge/ASP.NET%20Core-0f2326?style=flat-square" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/Django-0f2326?style=flat-square&logo=django&logoColor=2DD4BF" alt="Django" />
+<img src="https://img.shields.io/badge/REST%20APIs-0f2326?style=flat-square" alt="REST APIs" />
+
+**Frontend**&nbsp;
+<img src="https://img.shields.io/badge/React-0f2326?style=flat-square&logo=react&logoColor=2DD4BF" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-0f2326?style=flat-square&logo=typescript&logoColor=2DD4BF" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-0f2326?style=flat-square&logo=nextdotjs&logoColor=2DD4BF" alt="Next.js" />
+
+**Databases**&nbsp;
+<img src="https://img.shields.io/badge/SQL%20Server-0f2326?style=flat-square" alt="SQL Server" />
+<img src="https://img.shields.io/badge/PostgreSQL-0f2326?style=flat-square&logo=postgresql&logoColor=2DD4BF" alt="PostgreSQL" />
+
+**Cloud & DevOps**&nbsp;
+<img src="https://img.shields.io/badge/Azure-0f2326?style=flat-square" alt="Azure" />
+<img src="https://img.shields.io/badge/AWS-0f2326?style=flat-square" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-0f2326?style=flat-square&logo=docker&logoColor=2DD4BF" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-0f2326?style=flat-square&logo=githubactions&logoColor=2DD4BF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Azure%20DevOps-0f2326?style=flat-square" alt="Azure DevOps" />
+
+### Education & certifications
+
+- **Information Systems Engineering** — Universidad Peruana de Ciencias Aplicadas (UPC)
+- **Executive Program in Data Science** — Pacífico Business School (2024)
+- **Databricks:** DevOps Essentials for Data Engineering · Build Data Pipelines with Lakeflow Spark Declarative Pipelines · Deploy Workloads with Lakeflow Jobs · Data Ingestion with Lakeflow Connect (Oct 2026)
+
+### Languages
+
+Spanish (native) · English (professional, TOEIC) · Portuguese (conversational)
+
+<p align="center"><sub>Also available in <a href="https://rdcn93.github.io/es/">español</a> and <a href="https://rdcn93.github.io/pt/">português</a> on my portfolio.</sub></p>
