@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h1 align="center">Raúl Castañeda</h1>
+<h1 align="center">Rall Castañeda</h1>
 
 <p align="center">
   <b>Senior Software Engineer · now focused on Data Engineering</b><br/>
