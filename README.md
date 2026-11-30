@@ -1,85 +1,81 @@
 <p align="center">
-  <img src="assets/rc-icon.svg" width="88" alt="{RC] — Raúl Castañeda" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rc-mark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/rc-mark-light.svg" />
+    <img src="assets/rc-mark-dark.svg" width="120" alt="{RC] — Raúl Castañeda" />
+  </picture>
 </p>
 
 <h1 align="center">Raúl Castañeda</h1>
 
 <p align="center">
   <b>Senior Software Engineer · now focused on Data Engineering</b><br/>
-  <code>{ } ──▶ [ ]</code>&nbsp; From code to data · Lima, Peru · Open to remote roles (US / EU / LATAM)
+  <code>{ } ──▶ [ ]</code>&nbsp; From code to data · Lima, Peru
 </p>
 
 <p align="center">
   <a href="https://rdcn93.github.io"><img src="https://img.shields.io/badge/Portfolio-rdcn93.github.io-2DD4BF?style=flat-square&labelColor=061416" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/rdcn93"><img src="https://img.shields.io/badge/LinkedIn-rdcn93-2DD4BF?style=flat-square&logo=linkedin&logoColor=2DD4BF&labelColor=061416" alt="LinkedIn" /></a>
-  <a href="mailto:rdcn93@hotmail.com"><img src="https://img.shields.io/badge/Email-rdcn93@hotmail.com-2DD4BF?style=flat-square&labelColor=061416" alt="Email" /></a>
 </p>
 
 ---
 
-### About me
+I build enterprise and SaaS software with **.NET, React and Python**, and I am moving that experience into **data engineering**: pipelines with **Python, SQL, Databricks and Azure**, built with the same discipline as production software (testing, CI/CD, clean code). 10+ years working with teams and clients in the US, Europe and Latin America.
 
-For 10+ years I have built enterprise and SaaS software with .NET, C#, React, TypeScript and Python for clients in the United States, Europe and Latin America. Much of that work sat close to data: ETL packages with SSIS for a bank and a government ministry, and applications handling confidential banking and financial data.
+### Data engineering
 
-Today I bring that engineering discipline (testing, CI/CD, clean code) to data pipelines with **Python, SQL, Databricks and Azure**.
+<img src="https://img.shields.io/badge/Python-0f2326?style=for-the-badge&logo=python&logoColor=2DD4BF" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-0f2326?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/Databricks-0f2326?style=for-the-badge&logo=databricks&logoColor=2DD4BF" alt="Databricks" />
+<img src="https://img.shields.io/badge/PySpark-0f2326?style=for-the-badge&logo=apachespark&logoColor=2DD4BF" alt="PySpark" />
+<img src="https://img.shields.io/badge/Delta%20Lake-0f2326?style=for-the-badge" alt="Delta Lake" />
+<img src="https://img.shields.io/badge/Lakeflow-0f2326?style=for-the-badge" alt="Lakeflow" />
+<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0f2326?style=for-the-badge" alt="Azure Data Factory" />
+<img src="https://img.shields.io/badge/Synapse-0f2326?style=for-the-badge" alt="Synapse" />
+<img src="https://img.shields.io/badge/SSIS-0f2326?style=for-the-badge" alt="SSIS" />
+<img src="https://img.shields.io/badge/Power%20BI-0f2326?style=for-the-badge" alt="Power BI" />
 
-- **10+** years shipping software
-- **6** companies, US & LATAM
-- **4** Databricks badges in 2026
-- **3** continents of teammates
+### Backend
 
-### Experience
+<img src="https://img.shields.io/badge/.NET-0f2326?style=for-the-badge&logo=dotnet&logoColor=2DD4BF" alt=".NET" />
+<img src="https://img.shields.io/badge/C%23-0f2326?style=for-the-badge" alt="C#" />
+<img src="https://img.shields.io/badge/ASP.NET%20Core-0f2326?style=for-the-badge" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/Entity%20Framework-0f2326?style=for-the-badge" alt="Entity Framework" />
+<img src="https://img.shields.io/badge/Django-0f2326?style=for-the-badge&logo=django&logoColor=2DD4BF" alt="Django" />
+<img src="https://img.shields.io/badge/Node.js-0f2326?style=for-the-badge&logo=nodedotjs&logoColor=2DD4BF" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST%20APIs-0f2326?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/OAuth2%20%2F%20JWT-0f2326?style=for-the-badge" alt="OAuth2 / JWT" />
 
-| When | Role | Where |
-|---|---|---|
-| 2026 | Senior Software Engineer | **InAllMedia** · client **UL Solutions** — OAuth2 REST APIs, Microsoft Entra ID, Azure DevOps CI/CD (.NET 8, React, Next.js) |
-| 2022 – 2025 | Senior Software Engineer | **Bonzzu** · clients **Intelliflo** (financial advisory SaaS, CQRS, .NET, React) and **Pre-Pair** (desking and F&I for US RV dealerships, Django, PostgreSQL) |
-| 2022 | Senior Software Engineer | **Tismart** · client **Belcorp** — OWASP-based security and code-quality assessment (.NET) |
-| 2020 – 2022 | Semi-Senior Software Engineer | **Softtek** · client **BCP** — ETL packages with SSIS and banking applications (C#, SQL Server) |
-| 2016 – 2020 | Software Engineer | **Omnia Solution** — enterprise apps integrated with SAP (.NET, AngularJS, Angular, Java) |
-| 2015 – 2016 | Computer Science Intern | **Ministry of Education of Peru** — ASP.NET, SQL Server and SSIS |
+### Frontend
 
-### Tech stack
+<img src="https://img.shields.io/badge/React-0f2326?style=for-the-badge&logo=react&logoColor=2DD4BF" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-0f2326?style=for-the-badge&logo=typescript&logoColor=2DD4BF" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-0f2326?style=for-the-badge&logo=nextdotjs&logoColor=2DD4BF" alt="Next.js" />
+<img src="https://img.shields.io/badge/Angular-0f2326?style=for-the-badge&logo=angular&logoColor=2DD4BF" alt="Angular" />
 
-**Data**&nbsp;
-<img src="https://img.shields.io/badge/Python-0f2326?style=flat-square&logo=python&logoColor=2DD4BF" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-0f2326?style=flat-square" alt="SQL" />
-<img src="https://img.shields.io/badge/Databricks-0f2326?style=flat-square&logo=databricks&logoColor=2DD4BF" alt="Databricks" />
-<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0f2326?style=flat-square" alt="Azure Data Factory" />
-<img src="https://img.shields.io/badge/PySpark-0f2326?style=flat-square&logo=apachespark&logoColor=2DD4BF" alt="PySpark" />
-<img src="https://img.shields.io/badge/Delta%20Lake-0f2326?style=flat-square" alt="Delta Lake" />
-<img src="https://img.shields.io/badge/SSIS-0f2326?style=flat-square" alt="SSIS" />
+### Databases
 
-**Backend**&nbsp;
-<img src="https://img.shields.io/badge/.NET%20%2F%20C%23-0f2326?style=flat-square&logo=dotnet&logoColor=2DD4BF" alt=".NET / C#" />
-<img src="https://img.shields.io/badge/ASP.NET%20Core-0f2326?style=flat-square" alt="ASP.NET Core" />
-<img src="https://img.shields.io/badge/Django-0f2326?style=flat-square&logo=django&logoColor=2DD4BF" alt="Django" />
-<img src="https://img.shields.io/badge/REST%20APIs-0f2326?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/SQL%20Server-0f2326?style=for-the-badge" alt="SQL Server" />
+<img src="https://img.shields.io/badge/PostgreSQL-0f2326?style=for-the-badge&logo=postgresql&logoColor=2DD4BF" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-0f2326?style=for-the-badge&logo=mysql&logoColor=2DD4BF" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-0f2326?style=for-the-badge&logo=mongodb&logoColor=2DD4BF" alt="MongoDB" />
 
-**Frontend**&nbsp;
-<img src="https://img.shields.io/badge/React-0f2326?style=flat-square&logo=react&logoColor=2DD4BF" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-0f2326?style=flat-square&logo=typescript&logoColor=2DD4BF" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Next.js-0f2326?style=flat-square&logo=nextdotjs&logoColor=2DD4BF" alt="Next.js" />
+### Cloud & DevOps
 
-**Databases**&nbsp;
-<img src="https://img.shields.io/badge/SQL%20Server-0f2326?style=flat-square" alt="SQL Server" />
-<img src="https://img.shields.io/badge/PostgreSQL-0f2326?style=flat-square&logo=postgresql&logoColor=2DD4BF" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Azure-0f2326?style=for-the-badge" alt="Azure" />
+<img src="https://img.shields.io/badge/AWS-0f2326?style=for-the-badge" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-0f2326?style=for-the-badge&logo=docker&logoColor=2DD4BF" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-0f2326?style=for-the-badge&logo=githubactions&logoColor=2DD4BF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Azure%20DevOps-0f2326?style=for-the-badge" alt="Azure DevOps" />
+<img src="https://img.shields.io/badge/Git-0f2326?style=for-the-badge&logo=git&logoColor=2DD4BF" alt="Git" />
 
-**Cloud & DevOps**&nbsp;
-<img src="https://img.shields.io/badge/Azure-0f2326?style=flat-square" alt="Azure" />
-<img src="https://img.shields.io/badge/AWS-0f2326?style=flat-square" alt="AWS" />
-<img src="https://img.shields.io/badge/Docker-0f2326?style=flat-square&logo=docker&logoColor=2DD4BF" alt="Docker" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-0f2326?style=flat-square&logo=githubactions&logoColor=2DD4BF" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Azure%20DevOps-0f2326?style=flat-square" alt="Azure DevOps" />
+### Practices & tools
 
-### Education & certifications
+<img src="https://img.shields.io/badge/Clean%20Code%20%2F%20SOLID-0f2326?style=for-the-badge" alt="Clean Code / SOLID" />
+<img src="https://img.shields.io/badge/CQRS%20%2F%20DDD-0f2326?style=for-the-badge" alt="CQRS / DDD" />
+<img src="https://img.shields.io/badge/xUnit%20%2F%20Jest-0f2326?style=for-the-badge&logo=jest&logoColor=2DD4BF" alt="xUnit / Jest" />
+<img src="https://img.shields.io/badge/Scrum%20%2F%20SAFe-0f2326?style=for-the-badge" alt="Scrum / SAFe" />
+<img src="https://img.shields.io/badge/Claude-0f2326?style=for-the-badge&logo=claude&logoColor=2DD4BF" alt="Claude" />
+<img src="https://img.shields.io/badge/GitHub%20Copilot-0f2326?style=for-the-badge&logo=githubcopilot&logoColor=2DD4BF" alt="GitHub Copilot" />
 
-- **Information Systems Engineering** — Universidad Peruana de Ciencias Aplicadas (UPC)
-- **Executive Program in Data Science** — Pacífico Business School (2024)
-- **Databricks:** DevOps Essentials for Data Engineering · Build Data Pipelines with Lakeflow Spark Declarative Pipelines · Deploy Workloads with Lakeflow Jobs · Data Ingestion with Lakeflow Connect (Oct 2026)
-
-### Languages
-
-Spanish (native) · English (professional, TOEIC) · Portuguese (conversational)
-
-<p align="center"><sub>Also available in <a href="https://rdcn93.github.io/es/">español</a> and <a href="https://rdcn93.github.io/pt/">português</a> on my portfolio.</sub></p>
+<p align="center"><sub>More about me on my <a href="https://rdcn93.github.io">portfolio</a> · also in <a href="https://rdcn93.github.io/es/">español</a> and <a href="https://rdcn93.github.io/pt/">português</a></sub></p>
